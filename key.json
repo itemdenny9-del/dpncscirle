@@ -30,9 +30,7 @@
       "status": "approved",
       "max_devices": 1,
       "expiry_date": "2027-01-30",
-      "hwid": [
-        "955aa4e6e558f517"
-      ]
+      "hwid": []
     }
   }
 }
