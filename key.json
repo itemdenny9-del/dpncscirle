@@ -10,5 +10,11 @@
       "spammer_hwid_2"
     ]
   },
-  "keys": {}
+  "keys": {
+    "faisal": {
+      "status": "approved",
+      "max_devices": 1,
+      "expiry_date": "2027-01-30"
+    }
+  }
 }
