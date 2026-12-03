@@ -10,12 +10,5 @@
       "spammer_hwid_2"
     ]
   },
-  "keys": {
-    "DP-3CD0O4": {
-      "status": "approved",
-      "max_devices": 1,
-      "expiry_date": "2027-01-30",
-      "hwid": []
-    }
-  }
+  "keys": {}
 }
